@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phú Thọ – Ba dòng sông, một cội nguồn</title>
+<meta name="claude:search" content="Trang giới thiệu phân tích hiện trạng thương hiệu địa phương tỉnh Phú Thọ sau sáp nhập với Vĩnh Phúc và Hòa Bình năm 2025. Có hình ba dòng sông hợp lưu, ba vùng đất, logo và slogan, ưu điểm và hạn chế, nhận thức của năm nhóm công chúng. Giống một bài báo tương tác về city branding.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Noto+Serif:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#A8231B;--gold:#D9A93B;--jade:#2E7D62;--ink:#1E1512;--paper:#FBF8F3;--card:#fff;--line:#E6DDD0;--text:#2A211D;--mute:#6B5D55;--hero:#5A0E10;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#17110F;--card:#221A17;--line:#3A2E29;--text:#EFE6DD;--mute:#B3A399;--red:#E2574C;--hero:#3B0A0C}}
+:root[data-theme="dark"]{--paper:#17110F;--card:#221A17;--line:#3A2E29;--text:#EFE6DD;--mute:#B3A399;--red:#E2574C;--hero:#3B0A0C}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:400 17px/1.7 "Be Vietnam Pro",system-ui,sans-serif}
+h1,h2,h3{font-family:"Noto Serif",Georgia,serif;line-height:1.2;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+h2{font-size:clamp(28px,4vw,42px);font-weight:800;margin-bottom:18px}
+.lead{max-width:62ch;color:var(--mute)}
+/* hero */
+.hero{background:radial-gradient(ellipse at 70% 40%,#7d1517 0,var(--hero) 62%);color:#F7EBDD;padding:72px 0 0;overflow:hidden;position:relative}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(40px,7.5vw,92px);font-weight:800;letter-spacing:-.01em;max-width:11ch}
+.hero p{max-width:46ch;color:#E9D3BC;font-size:19px;margin:22px 0 0}
+.hero svg{display:block;width:100%;height:auto;margin-top:-40px}
+.river{fill:none;stroke-width:9;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:flow 3.2s ease-out forwards}
+.r2{animation-delay:.4s}.r3{animation-delay:.8s}
+@keyframes flow{to{stroke-dashoffset:0}}
+.legend{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;color:#E9D3BC;margin-top:26px}
+.legend i{display:inline-block;width:26px;height:5px;border-radius:3px;vertical-align:middle;margin-right:8px}
+/* regions */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0 0}
+.tab{font:500 15px "Be Vietnam Pro",sans-serif;padding:10px 18px;border:1.5px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;cursor:pointer}
+.tab:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.tab[aria-selected="true"]{background:var(--c,var(--red));border-color:var(--c,var(--red));color:#fff}
+.panel{display:none;margin-top:24px;border-left:6px solid var(--c,var(--red));background:var(--card);padding:28px 32px;border-radius:0 14px 14px 0}
+.panel.on{display:block}
+.panel h3{font-size:26px;margin-bottom:8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;padding:0;list-style:none}
+.chips li{font-size:14px;padding:4px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.merge{margin-top:26px;font-family:"Noto Serif",serif;font-size:20px;font-weight:600}
+/* values */
+.vals{background:var(--ink);color:#F3E8DC}
+.vals .lead{color:#C9B8AA}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:44px;border:1px solid #4a3a33}
+.v{padding:32px 26px;border-right:1px solid #4a3a33}
+.v:last-child{border-right:0}
+.v svg{width:44px;height:44px;stroke:var(--gold);fill:none;stroke-width:1.6}
+.v h3{font-size:20px;margin:16px 0 8px;color:var(--gold)}
+.v p{margin:0;font-size:15px;color:#D8C9BC}
+/* identity */
+.id{display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:56px;align-items:center}
+.badge{width:100%;max-width:320px;margin:auto}
+.slogan{font-family:"Noto Serif",serif;font-size:clamp(26px,3.6vw,38px);font-weight:600;color:var(--red);line-height:1.25;margin:14px 0 18px}
+.tl{margin:56px 0 0;padding:0;list-style:none;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 30px 30px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--red);border:3px solid var(--paper)}
+.tl b{font-family:"Noto Serif",serif;font-size:19px}
+.tl span{display:block;color:var(--mute);font-size:15px;max-width:64ch}
+/* pros cons */
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:40px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.pc>div{padding:34px}
+.pc>div+div{border-left:1px solid var(--line)}
+.pc h3{font-size:22px;margin-bottom:14px}
+.pc .p h3{color:var(--jade)}.pc .c h3{color:var(--red)}
+.pc ul{margin:0;padding-left:20px}.pc li{margin-bottom:10px;font-size:16px}
+/* publics */
+.pub{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pp{display:none;margin-top:22px;max-width:70ch}
+.pp.on{display:block}
+.pp h3{font-size:24px;margin-bottom:10px}
+.pp .need{margin-top:14px;padding:14px 18px;background:var(--paper);border-radius:10px;font-size:15px;color:var(--mute)}
+.pp .need b{color:var(--text)}
+/* end */
+.end{text-align:center;background:var(--hero);color:#F7EBDD}
+.end h2{max-width:20ch;margin:0 auto 18px}
+.end p{max-width:56ch;margin:0 auto;color:#E3CDB7}
+footer{padding:28px 0;font-size:13px;color:var(--mute);text-align:center}
+@media(max-width:760px){section{padding:60px 0}.id{grid-template-columns:1fr;gap:24px}.pc{grid-template-columns:1fr}.pc>div+div{border-left:0;border-top:1px solid var(--line)}.v{border-right:0;border-bottom:1px solid #4a3a33}.panel{padding:22px}}
+@media(prefers-reduced-motion:reduce){.river{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Ba dòng sông, một cội nguồn</h1>
+    <p>Sau sáp nhập năm 2025, Phú Thọ, Vĩnh Phúc và Hòa Bình hợp thành một tỉnh. Thương hiệu Phú Thọ mới cần kể một câu chuyện chung.</p>
+    <div class="legend">
+      <span><i style="background:#F2B8A0"></i>Phú Thọ · Đất Tổ</span>
+      <span><i style="background:#6FD1A8"></i>Vĩnh Phúc · Tam Đảo</span>
+      <span><i style="background:var(--gold)"></i>Hòa Bình · Mường</span>
+    </div>
+  </div>
+  <svg viewBox="0 0 1200 420" role="img" aria-label="Ba dòng sông hợp lưu về cổng Đền Hùng, nền trống đồng">
+    <g fill="none" stroke="#F7EBDD" stroke-opacity=".09" stroke-width="2">
+      <circle cx="930" cy="250" r="60"/><circle cx="930" cy="250" r="110" stroke-dasharray="3 9"/>
+      <circle cx="930" cy="250" r="160"/><circle cx="930" cy="250" r="210" stroke-dasharray="14 7"/><circle cx="930" cy="250" r="260"/>
+    </g>
+    <path class="river" stroke="#F2B8A0" d="M40 40 C260 60 300 220 520 270 S600 300 600 330"/>
+    <path class="river r2" stroke="#6FD1A8" d="M560 0 C560 120 600 200 600 330"/>
+    <path class="river r3" stroke="#D9A93B" d="M1160 50 C900 60 880 230 680 270 S600 300 600 330"/>
+    <g fill="#F7EBDD" transform="translate(600 420)">
+      <path d="M-120 0 L-120 -52 L-96 -52 L-96 -92 L-60 -92 L-60 -130 C-60 -170 60 -170 60 -130 L60 -92 L96 -92 L96 -52 L120 -52 L120 0Z"/>
+      <path fill="#5A0E10" d="M-30 0 L-30 -96 C-30 -128 30 -128 30 -96 L30 0Z"/>
+      <path stroke="#5A0E10" stroke-width="3" d="M-30 -14 H30 M-30 -28 H30 M-30 -42 H30"/>
+      <circle cy="-150" r="5" fill="#D9A93B"/>
+    </g>
+  </svg>
+</header>
+
+<section id="ba-vung">
+  <div class="wrap">
+    <h2>Ba vùng đất, ba sắc màu</h2>
+    <p class="lead">Mỗi địa phương mang một gương mặt riêng. Chọn một vùng để xem điều làm nên bản sắc của nó.</p>
+    <div class="tabs" role="tablist" data-group="vung">
+      <button class="tab" role="tab" aria-selected="true" style="--c:#A8231B">Phú Thọ</button>
+      <button class="tab" role="tab" aria-selected="false" style="--c:#2E7D62">Vĩnh Phúc</button>
+      <button class="tab" role="tab" aria-selected="false" style="--c:#B98A1C">Hòa Bình</button>
+    </div>
+    <div class="panel on" data-group="vung" style="--c:#A8231B">
+      <h3>Đất Tổ, vùng cội nguồn</h3>
+      <p>Gắn với thời đại các Vua Hùng và tín ngưỡng thờ cúng Hùng Vương. Hình ảnh Đất Tổ là dấu ấn có sức lan tỏa rộng nhất của tỉnh.</p>
+      <ul class="chips"><li>Đền Hùng</li><li>Giỗ Tổ Hùng Vương</li><li>Hát Xoan</li></ul>
+    </div>
+    <div class="panel" data-group="vung" style="--c:#2E7D62">
+      <h3>Núi rừng nghỉ dưỡng và công nghiệp</h3>
+      <p>Mạnh về cảnh quan và du lịch nghỉ dưỡng, đồng thời có nền tảng công nghiệp phát triển với nhiều khu công nghiệp, thu hút đầu tư.</p>
+      <ul class="chips"><li>Tam Đảo</li><li>Tây Thiên</li><li>Hồ Đại Lải</li><li>Khu công nghiệp</li></ul>
+    </div>
+    <div class="panel" data-group="vung" style="--c:#B98A1C">
+      <h3>Không gian văn hóa Mường, cửa ngõ Tây Bắc</h3>
+      <p>Mang đặc trưng văn hóa dân tộc Mường cùng cảnh quan sinh thái và các bản làng du lịch cộng đồng.</p>
+      <ul class="chips"><li>Văn hóa Mường</li><li>Hồ Hòa Bình</li><li>Mai Châu</li><li>Bản làng cộng đồng</li></ul>
+    </div>
+    <p class="merge">Hợp nhất mở ra một không gian phát triển rộng hơn và đòi hỏi một hình ảnh thương hiệu thống nhất trên nền các giá trị sẵn có.</p>
+  </div>
+</section>
+
+<section class="vals">
+  <div class="wrap">
+    <h2>Bốn nhóm giá trị của thương hiệu</h2>
+    <p class="lead">Sáp nhập mở rộng hệ thống giá trị cấu thành thương hiệu Phú Thọ.</p>
+    <div class="vgrid">
+      <div class="v"><svg viewBox="0 0 48 48"><path d="M6 42h36M10 42V22l14-12 14 12v20M19 42V30h10v12"/></svg><h3>Lịch sử, cội nguồn</h3><p>Đền Hùng và tín ngưỡng thờ cúng Hùng Vương.</p></div>
+      <div class="v"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="6"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="19"/></svg><h3>Văn hóa, bản sắc</h3><p>Hát Xoan, văn hóa Mường và các lễ hội truyền thống.</p></div>
+      <div class="v"><svg viewBox="0 0 48 48"><path d="M4 40 18 18l8 12 6-8 12 18zM34 10a4 4 0 1 0 .1 0"/></svg><h3>Thiên nhiên, du lịch</h3><p>Tam Đảo, hồ Hòa Bình, Mai Châu, Vườn quốc gia Xuân Sơn, đồi chè Long Cốc.</p></div>
+      <div class="v"><svg viewBox="0 0 48 48"><path d="M6 42V26h8v16M20 42V14h8v28M34 42V6h8v36"/></svg><h3>Kinh tế, đầu tư</h3><p>Công nghiệp, thương mại và dịch vụ.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="nhan-dien">
+  <div class="wrap">
+    <h2>Logo, slogan và các chiến dịch</h2>
+    <div class="id">
+      <svg class="badge" viewBox="0 0 300 300" role="img" aria-label="Biểu tượng cách điệu: cổng Đền Hùng trên ba dòng sông">
+        <circle cx="150" cy="150" r="140" fill="none" stroke="#2E7D62" stroke-width="5"/>
+        <circle cx="150" cy="150" r="128" fill="none" stroke="#A8231B" stroke-width="3"/>
+        <g fill="#A8231B"><path d="M110 150V104h14V80h52v24h14v46h-14v-38h-52v38z"/><path d="M135 150v-52h30v52z" fill="var(--paper)"/></g>
+        <path d="M60 165C90 205 210 205 240 165" fill="none" stroke="#D9A93B" stroke-width="10" stroke-linecap="round"/>
+        <path d="M70 160C100 195 200 195 230 160" fill="none" stroke="#2E7D62" stroke-width="7" stroke-linecap="round"/>
+        <path d="M82 156C108 184 192 184 218 156" fill="none" stroke="#A8231B" stroke-width="7" stroke-linecap="round"/>
+        <text x="150" y="250" text-anchor="middle" font-family="Noto Serif,serif" font-size="34" font-weight="800" fill="#A8231B">Phú Thọ</text>
+      </svg>
+      <div>
+        <p class="lead" style="margin:0">Trước sáp nhập, logo du lịch gắn với cổng Đền Hùng và biểu tượng ba dòng sông Thao, Đà, Lô. Đi cùng là slogan:</p>
+        <div class="slogan">“Phú Thọ – Về với cội nguồn dân tộc”</div>
+        <p class="lead" style="margin:0">Thông điệp định vị địa phương qua giá trị lịch sử, văn hóa, tâm linh. Tỉnh mới đã bắt đầu tìm kiếm logo biểu trưng chung. <small style="display:block;margin-top:8px">(Hình trên là minh họa cách điệu, không phải logo chính thức.)</small></p>
+      </div>
+    </div>
+    <ol class="tl">
+      <li><b>Trước sáp nhập</b><span>“Về với cội nguồn dân tộc” nhấn mạnh lịch sử, văn hóa và du lịch tâm linh.</span></li>
+      <li><b>2025 · “Phú Thọ – Đi để yêu”</b><span>Chương trình kích cầu du lịch, giới thiệu điểm đến, sản phẩm và đặc sản địa phương.</span></li>
+      <li><b>Sắc màu Du lịch Đất Tổ</b><span>Giới thiệu di sản, ẩm thực và sản phẩm du lịch đặc trưng của tỉnh.</span></li>
+      <li><b>Amazing Long Cốc</b><span>Đưa cảnh quan thiên nhiên đến gần công chúng, nhất là khách du lịch trẻ.</span></li>
+      <li><b>Nền tảng truyền thông</b><span>Cổng thông tin điện tử, cổng du lịch, mạng xã hội, báo chí, truyền hình, lễ hội, hội chợ và chương trình xúc tiến đầu tư.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Lợi thế và điểm nghẽn</h2>
+    <div class="pc">
+      <div class="p"><h3>Ưu điểm</h3><ul>
+        <li>Nền tảng lịch sử, văn hóa mang tính biểu tượng cao; hình ảnh Đền Hùng đã in sâu trong nhận thức qua nhiều thế hệ.</li>
+        <li>Sáp nhập mở rộng tài nguyên thương hiệu: di sản, văn hóa dân tộc, thiên nhiên và công nghiệp.</li>
+        <li>Truyền thông đa nền tảng, dùng video ngắn và mạng xã hội để tiếp cận người trẻ.</li></ul></div>
+      <div class="c"><h3>Hạn chế</h3><ul>
+        <li>Chưa thống nhất bản sắc: ba vùng dễ bị truyền thông như các điểm đến rời rạc.</li>
+        <li>Hình ảnh còn nghiêng về lịch sử, văn hóa, du lịch; chưa phản ánh đủ kinh tế, công nghiệp, đổi mới sáng tạo và môi trường đầu tư.</li>
+        <li>Thiếu hệ thống thông điệp chung nên hình ảnh dễ phân tán.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="pub">
+  <div class="wrap">
+    <h2>Phú Thọ trong mắt năm nhóm công chúng</h2>
+    <div class="tabs" role="tablist" data-group="pub">
+      <button class="tab" role="tab" aria-selected="true">Người dân</button>
+      <button class="tab" role="tab" aria-selected="false">Du khách trong nước</button>
+      <button class="tab" role="tab" aria-selected="false">Du khách quốc tế</button>
+      <button class="tab" role="tab" aria-selected="false">Nhà đầu tư</button>
+      <button class="tab" role="tab" aria-selected="false">Giới trẻ</button>
+    </div>
+    <div class="pp on" data-group="pub"><h3>Niềm tự hào và nhu cầu gắn kết</h3><p>Hình ảnh Phú Thọ gắn với tự hào về lịch sử và bản sắc quê hương. Ý thức về một bản sắc chung cần thời gian vì mỗi vùng còn tâm lý cộng đồng riêng.</p><div class="need"><b>Cần:</b> sự đồng thuận và gắn kết của cộng đồng cư dân.</div></div>
+    <div class="pp" data-group="pub"><h3>Đất Tổ là liên tưởng đầu tiên</h3><p>Đền Hùng, Giỗ Tổ và du lịch tâm linh nhận diện mạnh. Tam Đảo, Mai Châu, hồ Hòa Bình, Long Cốc mở thêm hướng nghỉ dưỡng, sinh thái, trải nghiệm.</p><div class="need"><b>Cần:</b> truyền thông thống nhất để các hình ảnh gắn kết với nhau.</div></div>
+    <div class="pp" data-group="pub"><h3>Tiềm năng từ di sản và trải nghiệm cộng đồng</h3><p>Thờ cúng Hùng Vương, Hát Xoan, văn hóa Mường và du lịch sinh thái hấp dẫn khách quan tâm văn hóa bản địa.</p><div class="need"><b>Cần:</b> truyền thông bằng ngoại ngữ, kết nối đơn vị lữ hành, sản phẩm phù hợp khách quốc tế.</div></div>
+    <div class="pp" data-group="pub"><h3>Đánh giá qua môi trường đầu tư</h3><p>Vị trí địa lý, giao thông, quỹ đất công nghiệp, nhân lực và khả năng kết nối vùng. Ba tỉnh hợp nhất nối các trung tâm công nghiệp, dịch vụ, du lịch, thương mại.</p><div class="need"><b>Cần:</b> truyền thông Phú Thọ như nơi kết hợp nền tảng văn hóa và tiềm năng kinh tế hiện đại.</div></div>
+    <div class="pp" data-group="pub"><h3>Tiếp nhận qua nội dung trực quan</h3><p>Video khám phá, ảnh check-in, ẩm thực, lễ hội. Tam Đảo, hồ Hòa Bình, đồi chè Long Cốc có sức hút trên nền tảng số.</p><div class="need"><b>Cần:</b> gắn nội dung với giá trị cốt lõi để biến quan tâm nhất thời thành nhận thức lâu dài.</div></div>
+  </div>
+</section>
+
+<section class="end">
+  <div class="wrap">
+    <h2>Giữ cái riêng, dựng nên cái chung</h2>
+    <p>Lịch sử và cội nguồn vẫn là nền tảng nổi bật. Thách thức là phát huy lợi thế từng vùng và tạo một bản sắc chung khác biệt, làm cơ sở cho định vị thương hiệu và chiến lược truyền thông giai đoạn tới.</p>
+  </div>
+</section>
+<footer class="wrap">Nội dung: bài phân tích mục 1.2 “Hiện trạng thương hiệu địa phương tỉnh Phú Thọ”, Nhóm 4.</footer>
+
+<script>
+document.querySelectorAll('.tabs').forEach(function(bar){
+  var g=bar.dataset.group, tabs=bar.querySelectorAll('.tab'), panels=document.querySelectorAll('[data-group="'+g+'"].panel,[data-group="'+g+'"].pp');
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){
+    tabs.forEach(function(x,j){x.setAttribute('aria-selected',i===j)});
+    panels.forEach(function(p,j){p.classList.toggle('on',i===j)});
+  })});
+});
+</script>
+</body>
+</html>
